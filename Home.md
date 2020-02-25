@@ -1,26 +1,33 @@
+[BEYOND99](https://www.beyond99.com/)is a strategic, tactical marketing & technology agency driven by data and focused on results. Delivering business growth with digital strategy, innovation & execution that can be measured.
 
-In the last year, video content has seen it’s a sudden rise in the marketing industry. And the reason it’s getting much attention because it’s extremely goal-oriented, direct and authentic in nature. In the marketing industry, consumerism is much dependent on trust so when the audience gets to see what’s behind the screen of the hard selling businessmen they develop a sense of trust. 
+We help Brands Win In The Connected World. It's no secret that people find brands online. If your company struggles to connect with people on their phones and computers, we can help. We're creators and communicators who love marketing technology almost as much as we love people. We understand that you have a unique story – let us tell it in the connected world.
 
+Our focus is clear
 
-If you’re just starting out with video marketing and looking for some marketing strategies, these tips are your go-to!
+Creating Simple, Effective Marketing Strategies that Connect with People Across Every Channel.
 
-1. Tell a compelling story - As the marketers are well versed with some marketing terms and strategies, the audience might not be sound with that information. So, if you’re planning to disseminate some good quality content always have a reference story in mind. Thoughtful storytelling evokes emotions among the audience. 
+The services that we provide are as follows:
 
-2. Quality over Quantity - Always remember grabbing the audience’s attention is crucial but that doesn’t mean you keep spamming their timeline with content all over the places. Have a planned structure of your postings and content. 
+Brand Strategy - We act as your consultant or as a CMO-level leadership helping brands understand their customers online, clarify their purpose, identify their strengths, weaknesses formulating actionable growth marketing plans to build long term success.
 
-3. Keep your content short and script - For high-quality video content always keep a certain time frame in mind. Script your video in a way that is highly relevant but also at the same time crisp and short in nature. If the topic is wide and multidirectional, plan a series of videos that also create a hype among the targeted audience. 
+Social Media - We're here to grow and engage your customer community with fresh, on-brand, impactful content and social posts. We've also got an army of social media tastemakers ready to get your products or services onto millions of screens.
 
-4. Go Live - It’s very important to interact with your audience in marketing so that they feel they secure doing business with you. Once in a month or so, you can plan a live series or a live QnA session with the audience. Not only it boosts interaction but also the consumers feel a notion of trustworthiness in you. Even 360 degree live videos have become very popular across the internet, so in case if you’re planning for some hard-packed action content always goes live!
+Digital Marketing - We craft thoughtful paid acquisition strategies by optimizing paid & organic search keywords to reach customers based on intent. And drive them to your site with well-rounded creatives, content & automation.
 
-5. Educate, Entertain and Inform - The most effective way to implement a quality video content is to enrich the audience with information, education along with entertainment. Only then it’s relevant and shareable content. Have a fun way of pitching your content, add humor and emotions to your content and there you go!
-If you plan to integrate video into your 2020 marketing plan, Peter Boyd has some suggestions:
+Web + Mobile - Let our team of front-end and back-end developers design you an impactful website and mobile app that functions seamlessly across all devices, is sure to convert and is easy to operate.
 
-“Be engaging and unique.”
-“Be mobile-friendly.”
-“Stick to a regular, optimized upload schedule.”
+Design & UX - We are experts at identifying and solving problems with a creative approach so that you reach your objectives. From prototypes to wireframes to usability testing to finally incorporating an amazing experience, we do it all.
 
-2020 is the year of ‘Video Marketing’ and there’s still a huge opportunity to learn and grow. With these absolute banging tips in your mind, you’re all set to nail the video presentations. Use social media to boost your engagement, and always keep evolving with time. 
+Along with this we also provide some specialized services that are
 
-Have you included video marketing into your content strategies? Tell us all in the comments below!
+1. Outsourced Marketing
 
-Visit BEYOND99 to now more about marketing strategy
+2. Linkedin Training
+
+3. Linkedin Advertising
+
+4. Influencer Marketing
+
+5. Event Marketing & Activation
+
+If you are looking for any of the services listed above then visit our website and know more about who we are and what we do. We promise you to give the best service and will dissolve your problems easily with guaranteed result.
